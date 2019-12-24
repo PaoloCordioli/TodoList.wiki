@@ -50,13 +50,13 @@ Il proposito di questo documento è quello di specificare i requisiti della nost
 &nbsp;&nbsp; 2.1 Funzionalità del prodotto <br>
 &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; L'applicazione "TodoList" deve : <br>
 &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; - permettere all'utente di inserire un nuovo todo; <br>
- &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; - permettere all'utente di eliminare un todo; <br>
+&nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; - permettere all'utente di eliminare un todo; <br>
 &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; - permettere all'utente di visualizzare i todo inseriti; <br>
 &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; - permettere all'utente di salvare i todo. <br>
  
 
 &nbsp;&nbsp; 2.2 Caratteristiche utente <br>
-&nbsp;&nbsp; L’utente dell’applicazione non deve avere particolari abilità in campo informatico, deve sapersi &nbsp;&nbsp;muoversi all’interno di una pagina web.
+&nbsp;&nbsp; L’utente dell’applicazione non deve avere particolari abilità in campo informatico, deve sapersi &nbsp;&nbsp;&nbsp;muoversi all’interno di una pagina web.
 
 &nbsp;&nbsp; 2.3 Vincoli generali <br>
 &nbsp;&nbsp; Nessuno
@@ -67,7 +67,7 @@ Il proposito di questo documento è quello di specificare i requisiti della nost
 3.&nbsp;Requisiti specifici <br>
 &nbsp;&nbsp; 3.1 Requisiti di interfaccia esterna <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 3.1.1 Interfaccia utente <br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; L’applicazione “TodoList” deve essere dotata di una friendly user interface, con form per &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;l'inserimento di un nuovo todo e una lista per visualizzare i todo. <br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; L’applicazione “TodoList” deve essere dotata di una friendly user interface, con form per &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;l'inserimento di un nuovo todo e una lista per visualizzare i todo. <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 3.1.2 Interfaccia hardware <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; L’applicazione “TodoList” non deve interfacciarsi con nessun sistema hardware. <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 3.1.3 Interfaccia software <br>
