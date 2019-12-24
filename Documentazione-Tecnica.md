@@ -17,12 +17,12 @@
 &nbsp;&nbsp;&nbsp;&nbsp; 3.1.2 Interfaccia hardware <br> 
 &nbsp;&nbsp;&nbsp;&nbsp;  3.1.3 Interfaccia software <br> 
 3.2 Requisiti funzionali <br> 
-   &nbsp;&nbsp;&nbsp;&nbsp;3.2.1 Scelta campionato di calcio <br> 
+   &nbsp;&nbsp;&nbsp;&nbsp;3.2.1 Inserimento di un nuovo todo <br> 
    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 3.2.1.1 Introduzione <br> 
    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 3.2.1.2 Input <br> 
    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 3.2.1.3 Elaborazione <br> 
    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 3.2.1.4 Output <br> 
-   &nbsp;&nbsp;&nbsp;&nbsp;3.2.2 Visualizzazione partite <br> 
+   &nbsp;&nbsp;&nbsp;&nbsp;3.2.2 Cancellazione di un todo <br> 
    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 3.2.2.1 Introduzione <br> 
    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 3.2.2.2 Input <br> 
    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 3.2.2.3 Elaborazione <br> 
@@ -76,7 +76,30 @@ Il proposito di questo documento è quello di specificare i requisiti della nost
 &nbsp;&nbsp; 3.2 Requisiti funzionali <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 3.2.1 Inserimento di un nuovo todo <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 3.2.1.1 Introduzione <br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Consente all'utente di poter inserire un nuovo todo <br> 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Consente all'utente di poter inserire un nuovo todo. <br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 3.2.1.2 Input <br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Inserimento del nuovo todo tramite un campo di testo. <br> 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 3.2.1.3 Elaborazione <br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Premendo sul pulsante "Add" questo verrà aggiunto alla lista completa di tutti i todo inseriti. <br> 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 3.2.1.4 Output <br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Come output verrà visualizzato questo todo all'interno di una lista contenente tutti i todo. <br> 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 3.2.1 Cancellazione todo <br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 3.2.1.1 Introduzione <br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Consente all'utente di poter eliminare un todo. <br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 3.2.1.2 Input <br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Premere il bottone "x" sul relativo todo. <br> 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 3.2.1.3 Elaborazione <br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Verrà individuato il todo selezionato ed eliminato dalla lista completa di tutti i todo inseriti. <br> 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 3.2.1.4 Output <br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Come output verrà aggiornata la lista. <br> 
+
+&nbsp;&nbsp; 3.3 Requisiti di prestazione <br>
+&nbsp;&nbsp; Sono richiesti tempi di risposta ragionevolmente contenuti per la stampa a video della lista dei todo.
+
+&nbsp;&nbsp; 3.3 Vincoli di progetto <br>
+&nbsp;&nbsp; Nessuno.
+
+
 
 
 
