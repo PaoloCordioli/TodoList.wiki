@@ -56,7 +56,7 @@ Il proposito di questo documento è quello di specificare i requisiti della nost
  
 
 &nbsp;&nbsp; 2.2 Caratteristiche utente <br>
-&nbsp;&nbsp; L’utente dell’applicazione non deve avere particolari abilità in campo informatico, deve sapersi muoversi all’interno di una pagina web.
+&nbsp;&nbsp; L’utente dell’applicazione non deve avere particolari abilità in campo informatico, deve sapersi &nbsp;&nbsp; muoversi all’interno di una pagina web.
 
 &nbsp;&nbsp; 2.3 Vincoli generali <br>
 &nbsp;&nbsp; Nessuno
@@ -67,7 +67,7 @@ Il proposito di questo documento è quello di specificare i requisiti della nost
 3.&nbsp;Requisiti specifici <br>
 &nbsp;&nbsp; 3.1 Requisiti di interfaccia esterna <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 3.1.1 Interfaccia utente <br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; L’applicazione “TodoList” deve essere dotata di una friendly user interface, con form per l'inserimento di un nuovo todo e una lista per  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  visualizzare i todo. <br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; L’applicazione “TodoList” deve essere dotata di una friendly user interface, con form per &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;l'inserimento di un nuovo todo e una lista per  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  visualizzare i todo. <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 3.1.2 Interfaccia hardware <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; L’applicazione “TodoList” non deve interfacciarsi con nessun sistema hardware. <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 3.1.3 Interfaccia software <br>
@@ -94,7 +94,7 @@ Il proposito di questo documento è quello di specificare i requisiti della nost
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Come output verrà aggiornata la lista. <br> 
 
 &nbsp;&nbsp; 3.3 Requisiti di prestazione <br>
-&nbsp;&nbsp; Sono richiesti tempi di risposta ragionevolmente contenuti per la stampa a video della lista dei todo.
+&nbsp;&nbsp; Sono richiesti tempi di risposta ragionevolmente contenuti per la stampa a video della lista dei &nbsp;&nbsp;todo.
 
 &nbsp;&nbsp; 3.3 Vincoli di progetto <br>
 &nbsp;&nbsp; Nessuno.
