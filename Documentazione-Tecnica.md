@@ -53,6 +53,7 @@ Il proposito di questo documento è quello di specificare i requisiti della nost
 &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; - permettere all'utente di eliminare un todo; <br>
 &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; - permettere all'utente di visualizzare i todo inseriti; <br>
 &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; - permettere all'utente di salvare i todo. <br>
+&nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; - permettere all'utente di modificare i todo. <br>
  
 
 &nbsp;&nbsp; 2.2 Caratteristiche utente <br>
@@ -87,11 +88,20 @@ Il proposito di questo documento è quello di specificare i requisiti della nost
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 3.2.1.1 Introduzione <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Consente all'utente di poter eliminare un todo. <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 3.2.1.2 Input <br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Premere il bottone "x" sul relativo todo. <br> 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Premere il bottone "trash" sul relativo todo. <br> 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 3.2.1.3 Elaborazione <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Verrà individuato il todo selezionato ed eliminato dalla lista completa di tutti i todo inseriti. <br> 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 3.2.1.4 Output <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Come output verrà aggiornata la lista. <br> 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 3.2.1 Modifica di un todo <br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 3.2.1.1 Introduzione <br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Consente all'utente di poter modificare un nuovo todo. <br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 3.2.1.2 Input <br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Premere il bottone "pencil" sul relativo todo. <br> 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 3.2.1.3 Elaborazione <br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Premendo sul pulsante "pencil" questo verrà eliminato dalla lista  di tutti i todo inseriti, e verrà inserito nel campo di testo per l'input. <br> 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 3.2.1.4 Output <br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Come output verrà visualizzato questo todo all'interno di una lista contenente tutti i todo. . <br> 
 
 &nbsp;&nbsp; 3.3 Requisiti di prestazione <br>
 &nbsp;&nbsp; Sono richiesti tempi di risposta ragionevolmente contenuti per la stampa a video della lista dei &nbsp;&nbsp;&nbsp;todo.
