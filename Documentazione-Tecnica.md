@@ -99,7 +99,7 @@ Il proposito di questo documento è quello di specificare i requisiti della nost
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 3.2.1.2 Input <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Premere il bottone "pencil" sul relativo todo. <br> 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 3.2.1.3 Elaborazione <br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Premendo sul pulsante "pencil" questo verrà eliminato dalla lista  di tutti i todo inseriti, e verrà &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;inserito nel campo di testo per l'input. <br> 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Premendo sul pulsante "pencil" questo verrà eliminato dalla lista  di tutti i todo inseriti, e verrà &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;inserito nel campo di testo per l'input. <br> 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 3.2.1.4 Output <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Come output verrà visualizzato questo todo all'interno di una lista contenente tutti i todo. . <br> 
 
@@ -108,12 +108,3 @@ Il proposito di questo documento è quello di specificare i requisiti della nost
 
 &nbsp;&nbsp; 3.3 Vincoli di progetto <br>
 &nbsp;&nbsp; Nessuno.
-
-
-
-
-
-
-
-
-
